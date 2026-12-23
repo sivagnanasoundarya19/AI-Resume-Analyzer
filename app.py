@@ -9,270 +9,220 @@ st.set_page_config(
     layout="wide"
 )
 
-# ----------------------------------
-# CAREER DATABASE
-# ----------------------------------
+# ---------------- CAREER DATABASE ----------------
 
 career_data = {
     "Data Analyst": {
         "domain": "Data & Analytics",
-        "skills": ["Python", "SQL", "Excel", "Power BI", "Statistics", "Data Visualization"],
-        "soft": ["Analytical Thinking", "Communication"]
+        "skills": ["Python", "SQL", "Excel", "Power BI", "Statistics", "Data Visualization"]
     },
     "Business Analyst": {
         "domain": "Business & Management",
-        "skills": ["Excel", "SQL", "Power BI", "Business Analysis", "Data Visualization"],
-        "soft": ["Communication", "Problem Solving", "Critical Thinking"]
+        "skills": ["Excel", "SQL", "Communication", "Problem Solving", "Power BI"]
     },
     "Python Developer": {
         "domain": "Software Development",
-        "skills": ["Python", "SQL", "Git", "OOP", "Problem Solving"],
-        "soft": ["Communication", "Teamwork"]
+        "skills": ["Python", "OOP", "Git", "Problem Solving", "SQL"]
     },
     "Java Developer": {
         "domain": "Software Development",
-        "skills": ["Java", "SQL", "OOP", "Git", "Problem Solving"],
-        "soft": ["Teamwork", "Problem Solving"]
+        "skills": ["Java", "OOP", "SQL", "Git", "Problem Solving"]
     },
     "Web Developer": {
         "domain": "Software Development",
-        "skills": ["HTML", "CSS", "JavaScript", "Python", "Git"],
-        "soft": ["Creativity", "Problem Solving"]
+        "skills": ["HTML", "CSS", "JavaScript", "Python", "Git"]
     },
     "AI Engineer": {
         "domain": "Data & AI",
-        "skills": ["Python", "Machine Learning", "Deep Learning", "Mathematics", "Statistics"],
-        "soft": ["Analytical Thinking", "Problem Solving"]
+        "skills": ["Python", "Machine Learning", "Statistics", "SQL"]
     },
     "Machine Learning Engineer": {
         "domain": "Data & AI",
-        "skills": ["Python", "Machine Learning", "Statistics", "SQL", "Data Analysis"],
-        "soft": ["Analytical Thinking", "Problem Solving"]
+        "skills": ["Python", "Machine Learning", "Statistics", "Data Visualization"]
     },
     "Cloud Engineer": {
         "domain": "Cloud & IT",
-        "skills": ["Linux", "Networking", "AWS", "Python", "Git"],
-        "soft": ["Problem Solving", "Communication"]
+        "skills": ["Cloud Computing", "Python", "Linux", "Networking"]
     },
     "Cybersecurity Analyst": {
         "domain": "Cybersecurity",
-        "skills": ["Networking", "Linux", "Cybersecurity", "Python", "SQL"],
-        "soft": ["Critical Thinking", "Problem Solving"]
+        "skills": ["Networking", "Linux", "Cybersecurity", "Problem Solving"]
     },
     "Network Engineer": {
         "domain": "Cloud & IT",
-        "skills": ["Networking", "Linux", "Cybersecurity", "Problem Solving"],
-        "soft": ["Communication", "Teamwork"]
+        "skills": ["Networking", "Linux", "Problem Solving", "Communication"]
     },
     "Database Administrator": {
-        "domain": "Cloud & IT",
-        "skills": ["SQL", "Database Management", "Python", "Linux"],
-        "soft": ["Problem Solving", "Attention to Detail"]
+        "domain": "Data & Analytics",
+        "skills": ["SQL", "Database Management", "Python", "Problem Solving"]
     },
     "UI/UX Designer": {
         "domain": "Design",
-        "skills": ["UI/UX Design", "Figma", "HTML", "CSS"],
-        "soft": ["Creativity", "Communication"]
+        "skills": ["UI/UX Design", "Creativity", "Communication", "Problem Solving"]
     },
     "Mechanical Design Engineer": {
         "domain": "Core Engineering",
-        "skills": ["AutoCAD", "SolidWorks", "Engineering Design", "Mathematics"],
-        "soft": ["Problem Solving", "Teamwork"]
+        "skills": ["CAD", "Problem Solving", "Communication", "Project Management"]
     },
     "Electrical Engineer": {
         "domain": "Core Engineering",
-        "skills": ["Electrical Circuits", "MATLAB", "Mathematics", "Engineering Design"],
-        "soft": ["Problem Solving", "Teamwork"]
+        "skills": ["Electrical Systems", "Problem Solving", "Communication", "Project Management"]
     },
     "Electronics Engineer": {
         "domain": "Core Engineering",
-        "skills": ["Electronics", "Embedded Systems", "C Programming", "MATLAB"],
-        "soft": ["Analytical Thinking", "Problem Solving"]
+        "skills": ["Electronics", "Problem Solving", "Programming", "Communication"]
     },
     "Civil Design Engineer": {
         "domain": "Core Engineering",
-        "skills": ["AutoCAD", "Civil Design", "Engineering Design", "Mathematics"],
-        "soft": ["Teamwork", "Communication"]
+        "skills": ["CAD", "Project Management", "Problem Solving", "Communication"]
     },
     "Financial Analyst": {
         "domain": "Finance",
-        "skills": ["Excel", "Financial Analysis", "Accounting", "Statistics"],
-        "soft": ["Analytical Thinking", "Attention to Detail"]
+        "skills": ["Excel", "Financial Analysis", "Statistics", "Communication"]
     },
     "Digital Marketing Analyst": {
         "domain": "Marketing",
-        "skills": ["Digital Marketing", "SEO", "Excel", "Data Analysis"],
-        "soft": ["Creativity", "Communication"]
+        "skills": ["Digital Marketing", "Excel", "Data Visualization", "Communication"]
     },
     "HR Analyst": {
         "domain": "Business & Management",
-        "skills": ["Excel", "HR Management", "Data Analysis"],
-        "soft": ["Communication", "Teamwork"]
+        "skills": ["Excel", "Communication", "Data Visualization", "Problem Solving"]
     },
     "Project Coordinator": {
         "domain": "Business & Management",
-        "skills": ["Project Management", "Excel", "Agile", "Communication"],
-        "soft": ["Leadership", "Teamwork", "Problem Solving"]
+        "skills": ["Project Management", "Communication", "Excel", "Problem Solving"]
     },
     "Operations Analyst": {
         "domain": "Business & Management",
-        "skills": ["Excel", "Data Analysis", "SQL", "Business Analysis"],
-        "soft": ["Analytical Thinking", "Communication"]
+        "skills": ["Excel", "SQL", "Problem Solving", "Communication"]
     },
     "Research Assistant": {
         "domain": "Research & Education",
-        "skills": ["Research", "Statistics", "Excel", "Data Analysis"],
-        "soft": ["Critical Thinking", "Communication"]
+        "skills": ["Research", "Statistics", "Communication", "Problem Solving"]
     }
-}
-
-# ----------------------------------
-# LEARNING RESOURCES
-# ----------------------------------
-
-resources = {
-    "Python": "Learn Python fundamentals, functions and practical projects.",
-    "SQL": "Practice SELECT, JOIN, GROUP BY and subqueries.",
-    "Excel": "Learn formulas, Pivot Tables and data visualization.",
-    "Power BI": "Build interactive dashboards and reports.",
-    "Statistics": "Study probability, averages and statistical analysis.",
-    "Machine Learning": "Explore supervised and unsupervised learning.",
-    "Deep Learning": "Understand neural networks and deep learning.",
-    "Java": "Learn Java fundamentals and object-oriented programming.",
-    "OOP": "Study classes, objects, inheritance and polymorphism.",
-    "Git": "Practice version control using Git and GitHub.",
-    "Problem Solving": "Practice logical thinking and coding exercises.",
-    "HTML": "Learn webpage structure and semantic HTML.",
-    "CSS": "Learn styling, layouts and responsive design.",
-    "JavaScript": "Practice JavaScript and interactive web development.",
-    "Data Visualization": "Learn charts, dashboards and storytelling with data.",
-    "Linux": "Practice Linux commands and operating system basics.",
-    "Networking": "Study computer networks and communication protocols.",
-    "AWS": "Explore cloud computing fundamentals.",
-    "Cybersecurity": "Learn security fundamentals and ethical practices.",
-    "Database Management": "Study database design and administration.",
-    "UI/UX Design": "Learn user research and interface design.",
-    "Figma": "Practice interface prototyping using Figma.",
-    "AutoCAD": "Learn technical drawings and CAD fundamentals.",
-    "SolidWorks": "Practice 3D modelling and mechanical design.",
-    "Engineering Design": "Study engineering design principles.",
-    "Electrical Circuits": "Practice circuit analysis fundamentals.",
-    "MATLAB": "Learn MATLAB programming and simulations.",
-    "Electronics": "Study electronic components and circuits.",
-    "Embedded Systems": "Learn microcontrollers and embedded concepts.",
-    "C Programming": "Practice C programming fundamentals.",
-    "Financial Analysis": "Learn financial statements and analysis.",
-    "Accounting": "Study accounting principles and financial reporting.",
-    "Digital Marketing": "Explore online marketing strategies.",
-    "SEO": "Learn search engine optimization fundamentals.",
-    "HR Management": "Study recruitment and human resource management.",
-    "Project Management": "Learn project planning and management.",
-    "Agile": "Understand Agile methods and Scrum fundamentals.",
-    "Business Analysis": "Learn business requirements and process analysis.",
-    "Civil Design": "Study structural and civil engineering design.",
-    "Research": "Practice research methods and technical documentation.",
-    "Communication": "Improve professional communication skills.",
-    "Teamwork": "Develop collaboration and team coordination skills.",
-    "Leadership": "Practice leadership and decision-making.",
-    "Critical Thinking": "Develop logical evaluation and reasoning.",
-    "Creativity": "Practice creative thinking and idea development.",
-    "Analytical Thinking": "Improve data interpretation and analytical reasoning.",
-    "Attention to Detail": "Develop accuracy and careful review habits."
 }
 
 all_skills = sorted(set(
     skill
     for career in career_data.values()
-    for skill in career["skills"] + career["soft"]
-))
+    for skill in career["skills"]
+) | {
+    "C", "C++", "JavaScript", "R", "Tableau",
+    "Microsoft Office", "Teamwork", "Leadership",
+    "Time Management", "Critical Thinking",
+    "Presentation", "Agile", "Git"
+})
+
+departments = [
+    "Computer Science Engineering",
+    "Information Technology",
+    "AI & Data Science",
+    "AI & Machine Learning",
+    "Electronics & Communication",
+    "Electrical & Electronics",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Biotechnology",
+    "B.Sc Computer Science",
+    "B.Sc Mathematics",
+    "B.Sc Physics",
+    "B.Com",
+    "BBA",
+    "MBA",
+    "BA",
+    "Other"
+]
+
+education_options = [
+    "Diploma",
+    "Undergraduate",
+    "Postgraduate",
+    "Doctorate",
+    "Other"
+]
+
+status_options = [
+    "Currently studying",
+    "Fresh graduate",
+    "Working professional",
+    "Career switcher",
+    "Other"
+]
 
 domains = sorted(set(
-    item["domain"] for item in career_data.values()
+    career["domain"] for career in career_data.values()
 ))
 
-# ----------------------------------
-# HEADER
-# ----------------------------------
+interest_options = [
+    "Artificial Intelligence",
+    "Data Analytics",
+    "Software Development",
+    "Web Development",
+    "Cloud Computing",
+    "Cybersecurity",
+    "Project Management",
+    "Business Management",
+    "Finance",
+    "Marketing",
+    "Human Resources",
+    "Core Engineering",
+    "UI/UX Design",
+    "Research",
+    "Entrepreneurship",
+    "Other"
+]
+
+# ---------------- HEADER ----------------
 
 st.title("🎯 CareerPath AI")
-st.subheader("Multi-Disciplinary Career Intelligence Platform")
+st.subheader("Discover Your Career. Identify Your Skills. Build Your Future.")
 
 st.write(
-    "Explore career opportunities, evaluate your skills, "
-    "identify learning gaps and build a personalized career roadmap."
+    "A career recommendation platform for students, graduates "
+    "and working professionals from different educational backgrounds."
 )
 
 st.info(
-    "Designed for college students, fresh graduates "
-    "and working professionals across multiple disciplines."
+    "You can explore careers beyond your current department. "
+    "Your department does not limit your career opportunities."
 )
 
-st.divider()
+# ---------------- APPLICATION FORM ----------------
 
-# ----------------------------------
-# USER PROFILE
-# ----------------------------------
+with st.form("career_profile_form"):
 
-st.header("👤 Professional Profile")
+    st.header("1. Personal & Educational Profile")
 
-with st.form("career_profile"):
+    name = st.text_input("Full Name")
 
     col1, col2 = st.columns(2)
 
     with col1:
-        name = st.text_input("Full Name")
-
-        education_level = st.selectbox(
-            "Education Level",
-            [
-                "Diploma",
-                "Undergraduate",
-                "Postgraduate",
-                "Doctorate",
-                "Other"
-            ]
+        education = st.selectbox(
+            "Highest Education Level",
+            education_options
         )
 
         department = st.selectbox(
-            "Department / Degree",
-            [
-                "Computer Science Engineering",
-                "Information Technology",
-                "Artificial Intelligence & Data Science",
-                "Artificial Intelligence & Machine Learning",
-                "Electronics & Communication Engineering",
-                "Electrical & Electronics Engineering",
-                "Mechanical Engineering",
-                "Civil Engineering",
-                "Biotechnology",
-                "B.Sc Computer Science",
-                "B.Sc Mathematics",
-                "B.Sc Physics",
-                "B.Com",
-                "BBA",
-                "MBA",
-                "BA",
-                "Other"
-            ]
+            "Department / Field of Study",
+            departments
         )
 
-        institution = st.text_input("College / University (Optional)")
-
-        graduation_year = st.selectbox(
-            "Graduation Year",
-            ["Not applicable"] + [str(y) for y in range(2020, 2036)]
+        college = st.text_input(
+            "College / University Name (Optional)"
         )
 
     with col2:
-        employment = st.selectbox(
+        graduation_year = st.number_input(
+            "Graduation Year",
+            min_value=2000,
+            max_value=2100,
+            value=2027
+        )
+
+        current_status = st.selectbox(
             "Current Status",
-            [
-                "College Student",
-                "Fresher",
-                "Employed",
-                "Career Switcher",
-                "Postgraduate Student"
-            ]
+            status_options
         )
 
         experience = st.selectbox(
@@ -280,270 +230,415 @@ with st.form("career_profile"):
             [
                 "No experience",
                 "Less than 1 year",
-                "1–2 years",
+                "1–3 years",
                 "3–5 years",
                 "More than 5 years"
             ]
         )
 
-        domain = st.selectbox(
+    st.divider()
+
+    st.header("2. Career Preferences")
+
+    col3, col4 = st.columns(2)
+
+    with col3:
+        preferred_domain = st.selectbox(
             "Preferred Career Domain",
             ["Explore All Domains"] + domains
         )
 
-        target_career = st.selectbox(
+    with col4:
+        preferred_career = st.selectbox(
             "Preferred Career",
             ["Explore All Careers"] + sorted(career_data.keys())
         )
 
-        career_goal = st.selectbox(
-            "Primary Career Goal",
-            [
-                "Campus Placement",
-                "First Job",
-                "Career Growth",
-                "Career Change",
-                "Higher Studies",
-                "Skill Development"
-            ]
-        )
+    career_goal = st.selectbox(
+        "Your Career Goal",
+        [
+            "Get my first job",
+            "Improve my current skills",
+            "Change my career",
+            "Prepare for placements",
+            "Explore career opportunities",
+            "Grow in my current profession"
+        ]
+    )
 
     st.divider()
 
-    st.subheader("🧠 Skills & Experience")
+    st.header("3. Skills & Abilities")
 
-    technical_skills = st.multiselect(
-        "Select your technical / professional skills",
-        all_skills
+    st.write(
+        "Select all the skills you currently have. "
+        "You can select more than one."
     )
 
-    projects = st.text_area(
-        "Projects / Practical Experience",
-        placeholder="Describe your projects or practical work."
+    selected_skills = st.multiselect(
+        "Your Current Skills",
+        all_skills,
+        placeholder="Search and select your skills"
     )
 
-    internships = st.text_area(
-        "Internships / Work Experience",
-        placeholder="Mention your internship or work experience."
+    st.divider()
+
+    st.header("4. Certificates & Achievements")
+
+    st.write(
+        "Upload your certificates. You can select multiple files."
     )
 
-    certifications = st.text_area(
-        "Certifications / Courses",
-        placeholder="Mention certificates or completed courses."
+    certificates = st.file_uploader(
+        "Upload Certificates",
+        type=["pdf", "png", "jpg", "jpeg"],
+        accept_multiple_files=True,
+        help="Accepted formats: PDF, PNG, JPG, JPEG"
     )
 
-    interests = st.text_area(
-        "Professional Interests",
-        placeholder="Mention the fields or activities you enjoy."
+    st.divider()
+
+    st.header("5. Academic & Personal Projects")
+
+    st.write(
+        "Upload your project reports, presentations or screenshots."
     )
 
-    submitted = st.form_submit_button(
+    projects = st.file_uploader(
+        "Upload Project Documents",
+        type=["pdf", "docx", "pptx", "png", "jpg", "jpeg"],
+        accept_multiple_files=True,
+        help="Accepted formats: PDF, DOCX, PPTX, PNG, JPG, JPEG"
+    )
+
+    st.divider()
+
+    st.header("6. Internship & Work Experience")
+
+    st.write(
+        "Upload internship certificates or experience documents, if available."
+    )
+
+    internships = st.file_uploader(
+        "Upload Internship Documents",
+        type=["pdf", "png", "jpg", "jpeg"],
+        accept_multiple_files=True,
+        help="Accepted formats: PDF, PNG, JPG, JPEG"
+    )
+
+    st.divider()
+
+    st.header("7. Professional Interests")
+
+    st.write(
+        "Select the professional areas you are interested in. "
+        "You do not need to write a paragraph."
+    )
+
+    professional_interests = st.multiselect(
+        "Select Your Interests",
+        interest_options,
+        placeholder="Choose your areas of interest"
+    )
+
+    additional_interest = st.text_input(
+        "Other Interest (Optional)",
+        placeholder="Enter another interest if it is not listed"
+    )
+
+    st.divider()
+
+    submit = st.form_submit_button(
         "🚀 Analyse My Career",
-        type="primary",
         use_container_width=True
     )
 
-# ----------------------------------
-# CAREER ANALYSIS
-# ----------------------------------
+# ---------------- ANALYSIS ----------------
 
-if submitted:
+if submit:
 
     if not name.strip():
-        st.warning("Please enter your full name.")
+        st.error("Please enter your full name.")
 
-    elif not technical_skills:
-        st.warning("Please select at least one skill to continue.")
+    elif not selected_skills:
+        st.warning("Please select at least one current skill.")
 
     else:
 
-        st.success(f"Welcome, {name}! Your career analysis is ready.")
-
-        st.divider()
-        st.header("📊 Professional Career Dashboard")
-
-        st.subheader("Profile Summary")
-
-        p1, p2, p3 = st.columns(3)
-
-        p1.metric("Education", education_level)
-        p2.metric("Department", department)
-        p3.metric("Career Status", employment)
-
-        st.write("**Career Goal:**", career_goal)
-        st.write("**Preferred Domain:**", domain)
-
-        # Career recommendations
-
-        selected_careers = {}
-
-        for career_name, details in career_data.items():
-
-            if domain != "Explore All Domains" and details["domain"] != domain:
-                continue
-
-            required = details["skills"] + details["soft"]
-            matched = [s for s in required if s in technical_skills]
-            missing = [s for s in required if s not in technical_skills]
-
-            score = round(len(matched) / len(required) * 100)
-
-            selected_careers[career_name] = {
-                "domain": details["domain"],
-                "score": score,
-                "matched": matched,
-                "missing": missing,
-                "required": required
-            }
-
-        if target_career != "Explore All Careers":
+        # Select career options
+        if preferred_career != "Explore All Careers":
             selected_careers = {
-                target_career: selected_careers[target_career]
+                preferred_career: career_data[preferred_career]
             }
 
-        ranked = sorted(
-            selected_careers.items(),
-            key=lambda x: x[1]["score"],
+        elif preferred_domain != "Explore All Domains":
+            selected_careers = {
+                name: data
+                for name, data in career_data.items()
+                if data["domain"] == preferred_domain
+            }
+
+        else:
+            selected_careers = career_data
+
+        # Calculate matching scores
+        results = []
+
+        for career, data in selected_careers.items():
+
+            required = data["skills"]
+            matched = [
+                skill for skill in required
+                if skill in selected_skills
+            ]
+            missing = [
+                skill for skill in required
+                if skill not in selected_skills
+            ]
+
+            score = round(
+                (len(matched) / len(required)) * 100
+            )
+
+            results.append({
+                "Career": career,
+                "Domain": data["domain"],
+                "Match Score": score,
+                "Matched Skills": matched,
+                "Missing Skills": missing
+            })
+
+        results = sorted(
+            results,
+            key=lambda x: x["Match Score"],
             reverse=True
         )
 
-        if not ranked:
-            st.warning("No careers available in the selected domain.")
-        else:
+        top_results = results[:3]
+        best = top_results[0]
 
-            st.subheader("🏆 Career Recommendations")
+        st.success("Your career profile has been analysed!")
 
-            for index, (career_name, details) in enumerate(ranked[:3], 1):
+        st.divider()
 
-                with st.container(border=True):
+        st.header("📊 Your Career Analysis Dashboard")
 
-                    st.markdown(f"### {index}. {career_name}")
+        col1, col2, col3 = st.columns(3)
 
-                    st.write("**Domain:**", details["domain"])
+        col1.metric(
+            "Best Career Match",
+            best["Career"]
+        )
 
-                    st.metric(
-                        "Skill Compatibility",
-                        f'{details["score"]}%'
-                    )
+        col2.metric(
+            "Compatibility Score",
+            f'{best["Match Score"]}%'
+        )
 
-                    st.progress(details["score"] / 100)
+        col3.metric(
+            "Skills Selected",
+            len(selected_skills)
+        )
 
-                    st.write(
-                        "**Matched Skills:**",
-                        ", ".join(details["matched"]) or "None yet"
-                    )
+        st.subheader("🏆 Top Career Recommendations")
 
-                    st.write(
-                        "**Skills to Develop:**",
-                        ", ".join(details["missing"]) or "All listed skills matched"
-                    )
+        for index, result in enumerate(top_results, 1):
 
-            # Selected career details
+            with st.container(border=True):
 
-            st.divider()
-            st.header("📈 Detailed Skill Analysis")
-
-            if target_career != "Explore All Careers":
-                analysis_career = target_career
-            else:
-                analysis_career = ranked[0][0]
-
-            details = selected_careers[analysis_career]
-
-            c1, c2, c3 = st.columns(3)
-
-            c1.metric("Compatibility", f'{details["score"]}%')
-            c2.metric("Skills Matched", len(details["matched"]))
-            c3.metric("Skills Missing", len(details["missing"]))
-
-            chart_data = pd.DataFrame({
-                "Skill Category": ["Matched Skills", "Missing Skills"],
-                "Count": [
-                    len(details["matched"]),
-                    len(details["missing"])
-                ]
-            })
-
-            if chart_data["Count"].sum() > 0:
-
-                fig = px.pie(
-                    chart_data,
-                    names="Skill Category",
-                    values="Count",
-                    hole=0.55,
-                    title=f"Skill Distribution – {analysis_career}"
+                st.subheader(
+                    f'{index}. {result["Career"]}'
                 )
 
-                st.plotly_chart(fig, use_container_width=True)
+                st.caption(result["Domain"])
 
-            st.subheader("📚 Personalized Learning Roadmap")
+                st.progress(
+                    result["Match Score"] / 100
+                )
 
-            if details["missing"]:
+                st.write(
+                    f'**Career Compatibility: {result["Match Score"]}%**'
+                )
 
-                for i, skill in enumerate(details["missing"], 1):
+                st.write(
+                    "**Matched Skills:**",
+                    ", ".join(result["Matched Skills"])
+                    if result["Matched Skills"]
+                    else "No matching skills yet"
+                )
 
-                    with st.expander(f"Step {i}: Develop {skill}"):
+                st.write(
+                    "**Skills to Improve:**",
+                    ", ".join(result["Missing Skills"])
+                    if result["Missing Skills"]
+                    else "You have all listed skills!"
+                )
 
-                        st.write(
-                            resources.get(
-                                skill,
-                                "Explore learning resources and practical exercises."
-                            )
-                        )
+        st.divider()
 
-            else:
-                st.success("All listed skills are matched! Explore advanced learning opportunities.")
+        st.header("📈 Career Compatibility Chart")
 
-            # Experience summary
+        chart_df = pd.DataFrame([
+            {
+                "Career": item["Career"],
+                "Match Score": item["Match Score"]
+            }
+            for item in top_results
+        ])
 
-            st.divider()
-            st.header("💼 Experience & Portfolio Summary")
+        fig = px.bar(
+            chart_df,
+            x="Career",
+            y="Match Score",
+            color="Match Score",
+            range_y=[0, 100],
+            title="Top Career Compatibility Scores",
+            text="Match Score"
+        )
 
-            st.write("**Projects:**", projects or "Not provided")
-            st.write("**Internships:**", internships or "Not provided")
-            st.write("**Certifications:**", certifications or "Not provided")
-            st.write("**Interests:**", interests or "Not provided")
+        st.plotly_chart(
+            fig,
+            use_container_width=True
+        )
+
+        st.divider()
+
+        st.header("🧭 Your Learning Roadmap")
+
+        missing_skills = best["Missing Skills"]
+
+        if missing_skills:
+
+            st.write(
+                f"To improve your profile for **{best['Career']}**, "
+                "focus on learning these skills:"
+            )
+
+            for number, skill in enumerate(missing_skills, 1):
+                st.write(f"{number}. {skill}")
 
             st.info(
-                "Your recommendations are based on the selected skills "
-                "and career requirements. Department does not restrict "
-                "career choices. Compatibility percentages are skill-match "
-                "scores, not job selection probabilities."
+                "Start with the fundamentals, practise through small "
+                "projects, and build a portfolio."
             )
 
-            report = f"""
-CAREERPATH AI - CAREER REPORT
+        else:
 
+            st.success(
+                "You already have all the skills listed for this career. "
+                "Continue practising and building projects."
+            )
+
+        st.divider()
+
+        st.header("👤 Profile Summary")
+
+        st.write(f"**Name:** {name}")
+        st.write(f"**Education:** {education}")
+        st.write(f"**Department:** {department}")
+        st.write(f"**College:** {college if college else 'Not provided'}")
+        st.write(f"**Graduation Year:** {graduation_year}")
+        st.write(f"**Current Status:** {current_status}")
+        st.write(f"**Experience:** {experience}")
+        st.write(f"**Career Goal:** {career_goal}")
+
+        st.write(
+            "**Professional Interests:**",
+            ", ".join(professional_interests)
+            if professional_interests else "Not provided"
+        )
+
+        if additional_interest.strip():
+            st.write(
+                "**Additional Interest:**",
+                additional_interest
+            )
+
+        st.write(
+            "**Certificates Uploaded:**",
+            len(certificates)
+        )
+
+        st.write(
+            "**Projects Uploaded:**",
+            len(projects)
+        )
+
+        st.write(
+            "**Internship Documents Uploaded:**",
+            len(internships)
+        )
+
+        st.caption(
+            "Uploaded files are accepted during this session. "
+            "They are not permanently stored or automatically analysed "
+            "by this version of the application."
+        )
+
+        st.divider()
+
+        st.header("📥 Download Your Career Report")
+
+        report = f"""
+CAREERPATH AI - CAREER ANALYSIS REPORT
+
+PERSONAL PROFILE
 Name: {name}
-Education: {education_level}
+Education: {education}
 Department: {department}
-Institution: {institution}
+College: {college}
 Graduation Year: {graduation_year}
-Employment Status: {employment}
+Current Status: {current_status}
 Experience: {experience}
-Career Goal: {career_goal}
 
-CAREER RECOMMENDATIONS
+CAREER PREFERENCES
+Career Goal: {career_goal}
+Preferred Domain: {preferred_domain}
+Preferred Career: {preferred_career}
+
+CURRENT SKILLS
+{", ".join(selected_skills)}
+
+PROFESSIONAL INTERESTS
+{", ".join(professional_interests)}
+Additional Interest: {additional_interest}
+
+UPLOADED DOCUMENTS
+Certificates: {", ".join([f.name for f in certificates]) or "None"}
+Projects: {", ".join([f.name for f in projects]) or "None"}
+Internships: {", ".join([f.name for f in internships]) or "None"}
+
+TOP CAREER RECOMMENDATIONS
 """
 
-            for career_name, result in ranked[:3]:
-                report += (
-                    f"\n{career_name}: {result['score']}% skill match"
-                    f"\nMatched: {', '.join(result['matched'])}"
-                    f"\nMissing: {', '.join(result['missing'])}\n"
-                )
+        for index, result in enumerate(top_results, 1):
 
-            st.download_button(
-                "📥 Download Career Analysis Report",
-                data=report,
-                file_name="CareerPath_AI_Report.txt",
-                mime="text/plain",
-                use_container_width=True
-            )
+            report += f"""
+
+{index}. {result["Career"]}
+Domain: {result["Domain"]}
+Compatibility: {result["Match Score"]}%
+Matched Skills: {", ".join(result["Matched Skills"])}
+Skills to Improve: {", ".join(result["Missing Skills"])}
+"""
+
+        report += """
+
+NOTE:
+Career compatibility scores are based on a rule-based skill matching system.
+Uploaded documents are not automatically read or analysed in this version.
+"""
+
+        st.download_button(
+            label="⬇️ Download Career Report",
+            data=report,
+            file_name="CareerPath_AI_Report.txt",
+            mime="text/plain",
+            use_container_width=True
+        )
 
 st.divider()
 
 st.caption(
-    "CareerPath AI | Multi-Disciplinary Career Guidance Platform | "
-    "Built with Python, Streamlit, Pandas and Plotly"
+    "CareerPath AI | Career Discovery & Skill Development Platform"
 )
